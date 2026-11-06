@@ -12,6 +12,8 @@ Never bypass safety checks (`--no-verify`, `--no-gpg-sign`) without explicit ins
 
 ## Commits
 
+Always commit completed work without asking — in logical units, as soon as a task or coherent chunk is done. Committing locally never needs confirmation (pushing still does).
+
 Default to creating new commits over amending. Never force-push to `main`. Don't commit files likely to contain secrets (`.env`, `credentials.json`, etc).
 
 Use conventional commits style.
