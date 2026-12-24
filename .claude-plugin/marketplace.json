@@ -1,0 +1,47 @@
+{
+  "name": "stelfox-curated",
+  "owner": {
+    "name": "Sam Stelfox",
+    "email": "sam@stelfox.net"
+  },
+  "description": "Personally curated Claude Code skills, vendored from upstream sources after review",
+  "metadata": {
+    "pluginRoot": "./configs/claude/plugins"
+  },
+  "plugins": [
+    { "name": "agentic-actions-auditor",        "source": "./configs/claude/plugins/agentic-actions-auditor" },
+    { "name": "ask-questions-if-underspecified", "source": "./configs/claude/plugins/ask-questions-if-underspecified" },
+    { "name": "audit-context-building",         "source": "./configs/claude/plugins/audit-context-building" },
+    { "name": "c-review",                       "source": "./configs/claude/plugins/c-review" },
+    { "name": "claude-in-chrome-troubleshooting", "source": "./configs/claude/plugins/claude-in-chrome-troubleshooting" },
+    { "name": "constant-time-analysis",         "source": "./configs/claude/plugins/constant-time-analysis" },
+    { "name": "culture-index",                  "source": "./configs/claude/plugins/culture-index" },
+    { "name": "debug-buttercup",                "source": "./configs/claude/plugins/debug-buttercup" },
+    { "name": "devcontainer-setup",             "source": "./configs/claude/plugins/devcontainer-setup" },
+    { "name": "differential-review",            "source": "./configs/claude/plugins/differential-review" },
+    { "name": "dimensional-analysis",           "source": "./configs/claude/plugins/dimensional-analysis" },
+    { "name": "fp-check",                       "source": "./configs/claude/plugins/fp-check" },
+    { "name": "gh-cli",                         "source": "./configs/claude/plugins/gh-cli" },
+    { "name": "git-cleanup",                    "source": "./configs/claude/plugins/git-cleanup" },
+    { "name": "insecure-defaults",              "source": "./configs/claude/plugins/insecure-defaults" },
+    { "name": "let-fate-decide",                "source": "./configs/claude/plugins/let-fate-decide" },
+    { "name": "modern-python",                  "source": "./configs/claude/plugins/modern-python" },
+    { "name": "mutation-testing",               "source": "./configs/claude/plugins/mutation-testing" },
+    { "name": "property-based-testing",         "source": "./configs/claude/plugins/property-based-testing" },
+    { "name": "seatbelt-sandboxer",             "source": "./configs/claude/plugins/seatbelt-sandboxer" },
+    { "name": "second-opinion",                 "source": "./configs/claude/plugins/second-opinion" },
+    { "name": "semgrep-rule-creator",           "source": "./configs/claude/plugins/semgrep-rule-creator" },
+    { "name": "semgrep-rule-variant-creator",   "source": "./configs/claude/plugins/semgrep-rule-variant-creator" },
+    { "name": "sharp-edges",                    "source": "./configs/claude/plugins/sharp-edges" },
+    { "name": "skill-improver",                 "source": "./configs/claude/plugins/skill-improver" },
+    { "name": "spec-to-code-compliance",        "source": "./configs/claude/plugins/spec-to-code-compliance" },
+    { "name": "static-analysis",                "source": "./configs/claude/plugins/static-analysis" },
+    { "name": "ste-writing",                    "source": "./configs/claude/plugins/ste-writing" },
+    { "name": "supply-chain-risk-auditor",      "source": "./configs/claude/plugins/supply-chain-risk-auditor" },
+    { "name": "testing-handbook-skills",        "source": "./configs/claude/plugins/testing-handbook-skills" },
+    { "name": "trailmark",                      "source": "./configs/claude/plugins/trailmark" },
+    { "name": "variant-analysis",               "source": "./configs/claude/plugins/variant-analysis" },
+    { "name": "workflow-skill-design",          "source": "./configs/claude/plugins/workflow-skill-design" },
+    { "name": "zeroize-audit",                  "source": "./configs/claude/plugins/zeroize-audit" }
+  ]
+}
